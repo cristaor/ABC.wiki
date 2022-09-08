@@ -4,8 +4,8 @@ Proyecto ABC
 **Información del equipo de desarrollo**
 
 
-| Proyecto | ABC |
-| ------------- | ------------- |
+| Proyecto  ABC |
+| ------------- |
 
 | **Integrante**  | 
 | Cristian Agudelo ([c.agudeloh@uniandes.edu.co](mailto:c.agudeloh@uniandes.edu.co))  | 
