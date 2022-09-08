@@ -4,10 +4,10 @@ Proyecto ABC
 **Información del equipo de desarrollo**
 
 
-| Proyecto | E-porra |
+| Proyecto | ABC |
 | ------------- | ------------- |
-| Grupo  |Grupo 8  |
-| **Integrante**  | **Rol**|
+
+| **Integrante**  | 
 | Cristian Agudelo ([c.agudeloh@uniandes.edu.co](mailto:c.agudeloh@uniandes.edu.co))  | 
 | Frank Candanoza ([f.candanoza@uniandes.edu.co](mailto:f.candanoza@uniandes.edu.co))  | 
 | David Hidalgo ([d.hidalgo@uniandes.edu.co](mailto:d.hidalgo@uniandes.edu.co))  | 
