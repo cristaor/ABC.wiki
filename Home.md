@@ -6,8 +6,7 @@ Proyecto ABC
 
 | Proyecto  ABC |
 | ------------- |
-
-| **Integrante**  | 
+| **Integrantes**  | 
 | Cristian Agudelo ([c.agudeloh@uniandes.edu.co](mailto:c.agudeloh@uniandes.edu.co))  | 
 | Frank Candanoza ([f.candanoza@uniandes.edu.co](mailto:f.candanoza@uniandes.edu.co))  | 
 | David Hidalgo ([d.hidalgo@uniandes.edu.co](mailto:d.hidalgo@uniandes.edu.co))  | 
